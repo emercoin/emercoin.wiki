@@ -1,1 +1,1 @@
-Welcome to the emercoin wiki!
+see [http://wiki.emercoin.com](http://wiki.emercoin.com)
